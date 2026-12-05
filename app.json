@@ -1,0 +1,1 @@
+{"buildpacks":[{"url":"heroku/nodejs"}],"description":"Makamesco Session Generator — generate a WhatsApp session via QR code or pairing code.","formation":{"web":{"quantity":1}},"keywords":["whatsapp","baileys","session"],"name":"makamesco-session-generator","repository":"https://github.com/sesco001/new-session","success_url":"/"}
