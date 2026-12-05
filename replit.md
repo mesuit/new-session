@@ -27,7 +27,7 @@ Server runs on port 5000 (0.0.0.0). Managed via the "Start application" workflow
 
 ## Dependencies
 
-- `@whiskeysockets/baileys` — Official WhatsApp Web API v6.7.24 (vendored in `./baileys-local/`)
+- `@whiskeysockets/baileys` — WhatsApp Web API, installed from npm as `junexbaileys@1.4.8` via the `npm:junexbaileys@1.4.8` alias
 - `libsignal` — Signal protocol (GitHub: whiskeysockets/libsignal-node)
 - `express` — Web server
 - `ws` — WebSocket server for real-time session updates
@@ -44,6 +44,6 @@ Server runs on port 5000 (0.0.0.0). Managed via the "Start application" workflow
 
 ## Notes
 
-- `@whiskeysockets/baileys` npm registry is blocked by Replit's package firewall — the compiled package is vendored in `./baileys-local/` (downloaded from the npm CDN tarball)
-- If you need to update baileys: `curl -sL https://registry.npmjs.org/@whiskeysockets/baileys/-/baileys-X.Y.Z.tgz -o /tmp/b.tgz && mkdir -p /tmp/bp && tar -xzf /tmp/b.tgz -C /tmp/bp --strip-components=1 && cp -r /tmp/bp ./baileys-local`
+- `@whiskeysockets/baileys` is installed from the npm registry as `junexbaileys@1.4.8` (alias in `package.json`); the old vendored `./baileys-local/` copy is no longer referenced or used. NOTE: the stale `baileys-local/` directory still exists on this branch because the snapshot push used here cannot delete files — delete it with a normal git push or the GitHub web UI before merging.
+- To update baileys, change the version in the `npm:junexbaileys@x.y.z` alias in `package.json` and run `pnpm install` to regenerate the lockfile.
 - Use `pnpm install` (not npm)
