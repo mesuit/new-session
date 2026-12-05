@@ -1,4 +1,3 @@
 onlyBuiltDependencies:
-  - baileys
+  - junexbaileys
   - protobufjs
-  - toxic-baileys
